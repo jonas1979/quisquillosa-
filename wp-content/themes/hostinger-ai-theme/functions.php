@@ -74,6 +74,10 @@ if ( ! version_compare( phpversion(), HOSTINGER_AI_WEBSITES_MINIMUM_PHP_VERSION,
     }
 }
 
+// ========================================
+// CÓDIGO AGREGADO POR CASCADE - 2025-08-03
+// ========================================
+
 // Incluir manejador de suscripciones personalizado para Quisquillosa
 require_once get_template_directory() . '/subscription-handler.php';
 

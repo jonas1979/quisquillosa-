@@ -2,6 +2,9 @@
 /**
  * Manejador de suscripciones personalizado para Quisquillosa
  * Procesa el formulario de suscripción y almacena datos en MailPoet
+ * 
+ * ARCHIVO CREADO POR CASCADE - Sistema de suscripción completo
+ * Última actualización: 2025-08-03
  */
 
 // Prevenir acceso directo
