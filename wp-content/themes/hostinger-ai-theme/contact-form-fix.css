@@ -1,0 +1,152 @@
+/* Estilos para restaurar el formulario de contacto de Hostinger AI Theme */
+/* Archivo creado para solucionar conflictos CSS causados por plugins */
+
+.hts-contact-form {
+    background: #f8f9fa;
+    padding: 40px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.hts-contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.hts-contact-form label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.hts-contact-form input[type="text"],
+.hts-contact-form input[type="email"],
+.hts-contact-form textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e1e5e9;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+    background-color: #fff;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
+}
+
+.hts-contact-form input[type="text"]:focus,
+.hts-contact-form input[type="email"]:focus,
+.hts-contact-form textarea:focus {
+    outline: none;
+    border-color: #007cba;
+    box-shadow: 0 0 0 3px rgba(0, 124, 186, 0.1);
+}
+
+.hts-contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.hts-contact-form input[type="text"]::placeholder,
+.hts-contact-form input[type="email"]::placeholder,
+.hts-contact-form textarea::placeholder {
+    color: #6c757d;
+    opacity: 1;
+}
+
+.hts-privacy-agree {
+    margin: 20px 0;
+}
+
+.hts-form-control {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.hts-form-control input[type="checkbox"] {
+    margin: 0;
+    margin-top: 2px;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.hts-form-control span {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555;
+}
+
+.hts-form-control a {
+    color: #007cba;
+    text-decoration: none;
+}
+
+.hts-form-control a:hover {
+    text-decoration: underline;
+}
+
+.hts-contact-form input[type="submit"] {
+    background-color: #007cba;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+.hts-contact-form input[type="submit"]:hover {
+    background-color: #005a87;
+    transform: translateY(-1px);
+}
+
+.hts-contact-form input[type="submit"]:active {
+    transform: translateY(0);
+}
+
+.validate-message {
+    min-height: 20px;
+    font-size: 14px;
+    color: #dc3545;
+    margin-top: 10px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .hts-contact-form {
+        padding: 20px;
+        margin: 0 15px;
+    }
+    
+    .hts-contact-form input[type="text"],
+    .hts-contact-form input[type="email"],
+    .hts-contact-form textarea {
+        font-size: 16px; /* Previene zoom en iOS */
+    }
+}
+
+/* Solución específica para conflictos con el plugin Favorites */
+.hts-contact-form input,
+.hts-contact-form textarea,
+.hts-contact-form button {
+    appearance: auto;
+    -webkit-appearance: auto;
+    -moz-appearance: auto;
+}
+
+/* Asegurar que los estilos del formulario de contacto tengan prioridad */
+.hts-section.hts-contact-form input[type="text"],
+.hts-section.hts-contact-form input[type="email"],
+.hts-section.hts-contact-form textarea {
+    background: #fff !important;
+    border: 2px solid #e1e5e9 !important;
+    box-shadow: none !important;
+}

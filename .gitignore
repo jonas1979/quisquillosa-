@@ -1,0 +1,78 @@
+# WordPress Core
+wp-admin/
+wp-includes/
+wp-*.php
+xmlrpc.php
+index.php
+
+# WordPress Config
+wp-config.php
+wp-config-sample.php
+
+# Database backups
+*.sql
+*.sql.gz
+
+# Uploads and cache
+wp-content/uploads/
+wp-content/cache/
+wp-content/advanced-cache.php
+wp-content/backup-db/
+wp-content/backups/
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-content/wp-cache-config.php
+
+# WordPress plugins (comment out if you want to track them)
+wp-content/plugins/akismet/
+wp-content/plugins/hello.php
+wp-content/plugins/index.php
+
+# WordPress themes (except your custom theme)
+wp-content/themes/twenty*/
+wp-content/themes/index.php
+
+# Log files
+*.log
+error_log
+debug.log
+
+# System files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Node modules
+node_modules/
+npm-debug.log
+
+# Composer
+vendor/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# WordPress specific
+wp-content/languages/
+wp-content/upgrade/
+
+# Cache and temporary files
+*.tmp
+*.temp
+
+# Our custom files to keep
+!wp-content/themes/hostinger-ai-theme/
+!wp-content/themes/hostinger-ai-theme/**
